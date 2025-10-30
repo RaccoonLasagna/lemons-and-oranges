@@ -1,5 +1,12 @@
-[gd_scene format=3 uid="uid://bot7y238wyfu8"]
+[gd_scene load_steps=2 format=3 uid="uid://bot7y238wyfu8"]
+
+[ext_resource type="PackedScene" uid="uid://cxoogwi7dg5d6" path="res://player.tscn" id="1_u7tui"]
 
 [node name="Node2D" type="Node2D"]
 
+[node name="Camera2D" type="Camera2D" parent="."]
+zoom = Vector2(5, 5)
+
 [node name="TileMapLayer" type="TileMapLayer" parent="."]
+
+[node name="Player" parent="TileMapLayer" instance=ExtResource("1_u7tui")]
